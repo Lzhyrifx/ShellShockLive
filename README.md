@@ -1,2 +1,2 @@
-# ShellShockLive
+# AutoShellShockLive
 基于Pygame,pyautogui适用于ShellShockLive的自动计算抛物线瞄准的程序
